@@ -1,0 +1,36 @@
+{
+  "v": 3,
+  "createdOnFiles": { "v": 1, "at": "2026-11-11T12:00:00Z" },
+  "title": "WalkingApp Diseño",
+  "launch": { "view": "canvas" },
+  "pages": [],
+  "boards": {
+    "Onboarding.dc.html": { "x": 0, "y": 0, "w": 390, "h": 844, "title": "1 · Bienvenida" },
+    "Main.dc.html": { "x": 470, "y": 0, "w": 390, "h": 844, "title": "2 · Inicio" },
+    "Walk.dc.html": { "x": 940, "y": 0, "w": 390, "h": 844, "title": "3 · Caminata en vivo" },
+    "Summary.dc.html": { "x": 1410, "y": 0, "w": 390, "h": 844, "title": "4 · Resumen y recorrido" },
+    "History.dc.html": { "x": 0, "y": 1244, "w": 390, "h": 844, "title": "5 · Historial y estadísticas" },
+    "Goals.dc.html": { "x": 470, "y": 1244, "w": 390, "h": 844, "title": "6 · Metas" },
+    "Rewards.dc.html": { "x": 940, "y": 1244, "w": 390, "h": 844, "title": "7 · Premios y logros" },
+    "Profile.dc.html": { "x": 1410, "y": 1244, "w": 390, "h": 844, "title": "8 · Perfil" }
+  },
+  "order": [
+    "Onboarding.dc.html",
+    "Main.dc.html",
+    "Walk.dc.html",
+    "Summary.dc.html",
+    "History.dc.html",
+    "Goals.dc.html",
+    "Rewards.dc.html",
+    "Profile.dc.html"
+  ],
+  "notes": {
+    "t1": { "x": 0, "y": -260, "text": "WalkingApp · camina, juega, gana", "kind": "title1", "maxW": 1800 },
+    "t2": { "x": 0, "y": 984, "text": "Progreso, metas y recompensas", "kind": "title1", "maxW": 1800 },
+    "tok": {
+      "x": 1880, "y": 0, "w": 300, "size": "s", "fill": "green",
+      "text": "Tokens\nFondo #F4FBF7 · Tinta #12332B · Texto 2 #4A6A60\nPrimario #0B7F59 · Verde ring #19B27A · Menta #DDF5EA\nTurquesa #12A5B5 · Sol #FFB547 · Coral #F2674A\nTipografía: Nunito 600/800/900\nRadios: 16 tarjetas · 28 hero · 999 botones\nMascota: Pipo (blob verde con zapatillas)"
+    }
+  },
+  "designSystems": []
+}

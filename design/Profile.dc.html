@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Perfil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:'Nunito',system-ui,sans-serif}a{text-decoration:none}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#F4FBF7;color:#12332B;padding:24px 20px 0;display:flex;flex-direction:column;gap:14px;overflow:hidden;position:relative">
+  <div style="display:flex;flex-direction:column;align-items:center;gap:6px">
+    <div style="width:96px;height:96px;border-radius:50%;background:#DDF5EA;display:flex;align-items:center;justify-content:center">
+      <svg width="72" height="72" viewBox="0 0 64 64" role="img" aria-label="Avatar de Alex"><path d="M12 34c0-13 9-22 20-22s20 9 20 22c0 10-8 18-20 18S12 44 12 34z" fill="#19B27A"/><circle cx="25" cy="32" r="4" fill="#fff"/><circle cx="39" cy="32" r="4" fill="#fff"/><circle cx="26" cy="33" r="2" fill="#12332B"/><circle cx="40" cy="33" r="2" fill="#12332B"/><path d="M26 41q6 5 12 0" stroke="#12332B" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M32 12c-2-6 2-9 6-9-1 4-2 7-6 9z" fill="#0B7F59"/></svg>
+    </div>
+    <div style="font-size:26px;font-weight:900">Alex</div>
+    <div style="background:#DDF5EA;color:#0B7F59;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:900">Nivel 7 · Explorador</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+    <div style="background:#fff;border-radius:18px;padding:12px 6px;text-align:center"><div style="font-size:22px;font-weight:900">186 km</div><div style="font-size:12px;font-weight:700;color:#4A6A60">Recorridos</div></div>
+    <div style="background:#fff;border-radius:18px;padding:12px 6px;text-align:center"><div style="font-size:22px;font-weight:900">38</div><div style="font-size:12px;font-weight:700;color:#4A6A60">Caminatas</div></div>
+    <div style="background:#fff;border-radius:18px;padding:12px 6px;text-align:center"><div style="font-size:22px;font-weight:900">21</div><div style="font-size:12px;font-weight:700;color:#4A6A60">Racha máx.</div></div>
+  </div>
+
+  <a href="History.dc.html" style="background:#fff;border-radius:18px;padding:0 16px;min-height:56px;display:flex;align-items:center;gap:12px;color:#12332B;font-size:16px;font-weight:800"><span style="flex-grow:1">Historial y estadísticas</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A6A60" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+  <div style="background:#fff;border-radius:18px;padding:0 16px;min-height:56px;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:800"><span style="flex-grow:1">Recordatorio diario</span><span style="font-size:14px;color:#4A6A60;font-weight:700">18:00</span><div style="width:48px;height:28px;border-radius:999px;background:#0B7F59;position:relative"><div style="position:absolute;right:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff"></div></div></div>
+  <div style="background:#fff;border-radius:18px;padding:0 16px;min-height:56px;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:800"><span style="flex-grow:1">Unidades</span><span style="font-size:14px;color:#4A6A60;font-weight:700">Kilómetros</span></div>
+  <div style="background:#fff;border-radius:18px;padding:0 16px;min-height:56px;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:800"><span style="flex-grow:1">Permisos de ubicación y actividad</span><span style="font-size:14px;color:#0B7F59;font-weight:800">Activos</span></div>
+  <div style="background:#fff;border-radius:18px;padding:0 16px;min-height:56px;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:800"><span style="flex-grow:1">Modo oscuro</span><div style="width:48px;height:28px;border-radius:999px;background:#C9D9D1;position:relative"><div style="position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff"></div></div></div>
+  <a href="Onboarding.dc.html" style="min-height:48px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;color:#B8341A">Cerrar sesión</a>
+
+  <div style="position:absolute;left:0;right:0;bottom:0;height:72px;background:#fff;border-top:1px solid #E3F1EA;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;padding:0 8px;box-sizing:border-box">
+    <a href="Main.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Inicio</a>
+    <a href="Walk.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3L3 5v16l6-2 6 2 6-2V3l-6 2-6-2zM9 3v16M15 5v16"/></svg></span>Mapa</a>
+    <a href="Goals.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>Metas</a>
+    <a href="Rewards.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span>Premios</a>
+    <a href="Profile.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#0B7F59;font-size:11px;font-weight:800"><span style="background:#DDF5EA;border-radius:999px;padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Perfil</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

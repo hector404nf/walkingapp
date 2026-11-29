@@ -1,0 +1,11 @@
+# Genera el ícono de la app (Pipo). Se corre con: dart run flutter_launcher_icons
+# Las imágenes salen de assets/icon/ (se dibujaron con core/pipo.dart).
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/icon.png
+  # iOS no admite transparencia en el ícono.
+  remove_alpha_ios: true
+  # Android adaptable: fondo menta + Pipo encima (con margen para que el sistema lo recorte).
+  adaptive_icon_background: "#DDF5EA"
+  adaptive_icon_foreground: assets/icon/icon_foreground.png

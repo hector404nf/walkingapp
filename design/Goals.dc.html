@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Metas</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:'Nunito',system-ui,sans-serif}a{text-decoration:none}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#F4FBF7;color:#12332B;padding:24px 20px 0;display:flex;flex-direction:column;gap:14px;overflow:hidden;position:relative">
+  <div>
+    <div style="font-size:28px;font-weight:900;line-height:1.1">Mis metas</div>
+    <div style="font-size:14px;font-weight:600;color:#4A6A60;margin-top:2px">Elige un reto que te motive, ¡tú decides!</div>
+  </div>
+
+  <div style="background:#fff;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px;box-shadow:0 4px 14px rgba(18,51,43,.05)">
+    <div style="display:flex;align-items:center;gap:12px">
+      <svg width="56" height="56" viewBox="0 0 56 56" role="img" aria-label="74%"><circle cx="28" cy="28" r="23" fill="none" stroke="#E3F1EA" stroke-width="7"/><circle cx="28" cy="28" r="23" fill="none" stroke="#19B27A" stroke-width="7" stroke-linecap="round" stroke-dasharray="107 145" transform="rotate(-90 28 28)"/></svg>
+      <div style="flex-grow:1"><div style="font-size:13px;font-weight:800;color:#0B7F59">DIARIA</div><div style="font-size:22px;font-weight:900">10.000 pasos</div></div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <button aria-label="Menos" style="width:44px;height:44px;border-radius:50%;border:0;background:#DDF5EA;color:#0B7F59;font-family:inherit;font-size:24px;font-weight:900">−</button>
+        <button aria-label="Más" style="width:44px;height:44px;border-radius:50%;border:0;background:#0B7F59;color:#fff;font-family:inherit;font-size:24px;font-weight:900">+</button>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <span style="background:#F4FBF7;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;color:#4A6A60">5.000 · Suave</span>
+      <span style="background:#0B7F59;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;color:#fff">10.000 · Activo</span>
+      <span style="background:#F4FBF7;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:800;color:#4A6A60">15.000 · Pro</span>
+    </div>
+  </div>
+
+  <div style="background:#fff;border-radius:24px;padding:16px;display:flex;align-items:center;gap:12px;box-shadow:0 4px 14px rgba(18,51,43,.05)">
+    <svg width="56" height="56" viewBox="0 0 56 56" role="img" aria-label="59%"><circle cx="28" cy="28" r="23" fill="none" stroke="#E3F1EA" stroke-width="7"/><circle cx="28" cy="28" r="23" fill="none" stroke="#12A5B5" stroke-width="7" stroke-linecap="round" stroke-dasharray="85 145" transform="rotate(-90 28 28)"/></svg>
+    <div style="flex-grow:1"><div style="font-size:13px;font-weight:800;color:#0B6F7B">SEMANAL</div><div style="font-size:22px;font-weight:900">70.000 pasos</div><div style="font-size:13px;font-weight:700;color:#4A6A60">Te faltan 28.800 · 3 días</div></div>
+    <span style="background:#E0F6F8;color:#0B6F7B;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:900">Editar</span>
+  </div>
+
+  <div style="background:#fff;border-radius:24px;padding:16px;display:flex;align-items:center;gap:12px;box-shadow:0 4px 14px rgba(18,51,43,.05)">
+    <svg width="56" height="56" viewBox="0 0 56 56" role="img" aria-label="49%"><circle cx="28" cy="28" r="23" fill="none" stroke="#E3F1EA" stroke-width="7"/><circle cx="28" cy="28" r="23" fill="none" stroke="#FFB547" stroke-width="7" stroke-linecap="round" stroke-dasharray="71 145" transform="rotate(-90 28 28)"/></svg>
+    <div style="flex-grow:1"><div style="font-size:13px;font-weight:800;color:#7A4B00">MENSUAL</div><div style="font-size:22px;font-weight:900">300.000 pasos</div><div style="font-size:13px;font-weight:700;color:#4A6A60">Faltan 152.000 · 19 días</div></div>
+    <span style="background:#FFF1D6;color:#7A4B00;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:900">Editar</span>
+  </div>
+
+  <div style="background:#FFE6DF;border-radius:20px;padding:12px 14px;display:flex;align-items:center;gap:12px">
+    <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="7" fill="#F2674A"/><path d="M8 16l-2 6 6-3 6 3-2-6" fill="#B8341A"/></svg>
+    <div style="font-size:14px;font-weight:800;color:#6B1F0E;line-height:1.3">Cumple tu meta semanal y gana la medalla <b>Constante</b> +200 XP</div>
+  </div>
+
+  <div style="position:absolute;left:0;right:0;bottom:0;height:72px;background:#fff;border-top:1px solid #E3F1EA;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;padding:0 8px;box-sizing:border-box">
+    <a href="Main.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span>Inicio</a>
+    <a href="Walk.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3L3 5v16l6-2 6 2 6-2V3l-6 2-6-2zM9 3v16M15 5v16"/></svg></span>Mapa</a>
+    <a href="Goals.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#0B7F59;font-size:11px;font-weight:800"><span style="background:#DDF5EA;border-radius:999px;padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>Metas</a>
+    <a href="Rewards.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg></span>Premios</a>
+    <a href="Profile.dc.html" style="display:flex;flex-direction:column;align-items:center;gap:2px;color:#4A6A60;font-size:11px;font-weight:800"><span style="padding:4px 16px;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>Perfil</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

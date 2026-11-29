@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Historial y estadísticas</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:'Nunito',system-ui,sans-serif}a{text-decoration:none}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#F4FBF7;color:#12332B;padding:20px 20px 0;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Main.dc.html" aria-label="Volver" style="width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12332B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div style="font-size:26px;font-weight:900">Mi historial</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#E3F1EA;border-radius:999px;padding:4px">
+    <button style="height:40px;border:0;border-radius:999px;background:transparent;font-family:inherit;font-size:14px;font-weight:800;color:#4A6A60">Día</button>
+    <button style="height:40px;border:0;border-radius:999px;background:#fff;font-family:inherit;font-size:14px;font-weight:900;color:#0B7F59;box-shadow:0 2px 6px rgba(18,51,43,.1)">Semana</button>
+    <button style="height:40px;border:0;border-radius:999px;background:transparent;font-family:inherit;font-size:14px;font-weight:800;color:#4A6A60">Mes</button>
+  </div>
+
+  <div style="background:#fff;border-radius:24px;padding:16px 16px 12px;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;align-items:baseline;gap:8px"><div style="font-size:28px;font-weight:900">41.200</div><div style="font-size:14px;font-weight:700;color:#4A6A60">pasos esta semana</div></div>
+    <svg width="318" height="156" viewBox="0 0 318 156" role="img" aria-label="Pasos por día de la semana">
+      <line x1="0" y1="38" x2="318" y2="38" stroke="#F2674A" stroke-width="2" stroke-dasharray="5 5"/>
+      <text x="318" y="30" text-anchor="end" font-size="12" font-weight="800" fill="#B8341A" font-family="Nunito">Meta 10.000</text>
+      <g>
+        <rect x="6" y="55" width="30" height="75" rx="10" fill="#9ADBC0"/>
+        <rect x="51" y="74" width="30" height="56" rx="10" fill="#9ADBC0"/>
+        <rect x="96" y="35" width="30" height="95" rx="10" fill="#19B27A"/>
+        <rect x="141" y="58" width="30" height="72" rx="10" fill="#9ADBC0"/>
+        <rect x="186" y="45" width="30" height="85" rx="10" fill="#9ADBC0"/>
+        <rect x="231" y="62" width="30" height="68" rx="10" fill="#12A5B5"/>
+        <rect x="276" y="118" width="30" height="12" rx="6" fill="#E3F1EA"/>
+      </g>
+      <g font-size="12" font-weight="800" fill="#4A6A60" text-anchor="middle" font-family="Nunito">
+        <text x="21" y="150">L</text><text x="66" y="150">M</text><text x="111" y="150">X</text><text x="156" y="150">J</text><text x="201" y="150">V</text><text x="246" y="150">S</text><text x="291" y="150">D</text>
+      </g>
+    </svg>
+    <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#4A6A60"><span>Promedio 6.870</span><span>Mejor día: Miércoles</span></div>
+  </div>
+
+  <div style="font-size:18px;font-weight:900;margin-top:2px">Caminatas recientes</div>
+
+  <div style="display:flex;flex-direction:column;gap:10px">
+    <a href="Summary.dc.html" style="background:#fff;border-radius:18px;padding:10px;display:flex;align-items:center;gap:12px;color:#12332B">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#E9F3E4"/><path d="M10 52 C 16 44, 14 38, 26 35 S 40 28, 42 22 S 36 14, 50 10" stroke="#F2674A" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <div style="flex-grow:1"><div style="font-size:16px;font-weight:900">Sábado 11 · tarde</div><div style="font-size:13px;font-weight:700;color:#4A6A60">3,24 km · 47 min · 4.310 pasos</div></div>
+      <span style="font-size:13px;font-weight:900;color:#0B7F59">+120 XP</span>
+    </a>
+    <div style="background:#fff;border-radius:18px;padding:10px;display:flex;align-items:center;gap:12px">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#E9F3E4"/><path d="M8 40 C 20 52, 26 24, 38 34 S 50 44, 56 18" stroke="#12A5B5" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <div style="flex-grow:1"><div style="font-size:16px;font-weight:900">Viernes 10 · mañana</div><div style="font-size:13px;font-weight:700;color:#4A6A60">5,10 km · 1h 02m · 6.820 pasos</div></div>
+      <span style="font-size:13px;font-weight:900;color:#0B7F59">+180 XP</span>
+    </div>
+    <div style="background:#fff;border-radius:18px;padding:10px;display:flex;align-items:center;gap:12px">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#E9F3E4"/><path d="M12 16 C 24 12, 22 30, 34 30 S 44 46, 54 48" stroke="#FFB547" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <div style="flex-grow:1"><div style="font-size:16px;font-weight:900">Miércoles 8 · noche</div><div style="font-size:13px;font-weight:700;color:#4A6A60">2,80 km · 36 min · 3.750 pasos</div></div>
+      <span style="font-size:13px;font-weight:900;color:#0B7F59">+90 XP</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

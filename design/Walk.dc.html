@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Caminata en vivo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:'Nunito',system-ui,sans-serif}a{text-decoration:none}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#E9F3E4;color:#12332B;position:relative;overflow:hidden">
+  <svg style="position:absolute;left:0;top:0" width="390" height="560" viewBox="0 0 390 560" role="img" aria-label="Mapa con la ruta recorrida">
+    <rect width="390" height="560" fill="#E9F3E4"/>
+    <rect x="-10" y="60" width="150" height="110" rx="18" fill="#CDEBC8"/>
+    <rect x="230" y="330" width="170" height="130" rx="18" fill="#CDEBC8"/>
+    <path d="M-10 250 C 80 230, 140 290, 230 270 S 360 300, 400 280" stroke="#BFE6EC" stroke-width="34" fill="none"/>
+    <g stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round">
+      <path d="M0 120 L390 150"/><path d="M0 420 L390 380"/><path d="M110 0 L150 560"/><path d="M290 0 L260 560"/><path d="M0 330 L200 520"/>
+    </g>
+    <g fill="#F6F1E6"><rect x="160" y="170" width="60" height="50" rx="8"/><rect x="170" y="440" width="70" height="60" rx="8"/><rect x="20" y="440" width="70" height="70" rx="8"/><rect x="310" y="170" width="70" height="60" rx="8"/></g>
+    <path d="M70 470 C 90 430, 80 400, 130 380 S 200 350, 210 300 S 150 240, 200 200 S 290 170, 300 120" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 470 C 90 430, 80 400, 130 380 S 200 350, 210 300 S 150 240, 200 200 S 290 170, 300 120" stroke="#F2674A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="70" cy="470" r="9" fill="#19B27A" stroke="#fff" stroke-width="4"/>
+    <circle cx="300" cy="120" r="24" fill="#12A5B5" opacity=".25"/>
+    <circle cx="300" cy="120" r="11" fill="#12A5B5" stroke="#fff" stroke-width="4"/>
+  </svg>
+
+  <div style="position:absolute;left:16px;right:16px;top:20px;display:flex;align-items:center;justify-content:space-between">
+    <a href="Main.dc.html" aria-label="Volver" style="width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(18,51,43,.15)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12332B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+    <div style="background:#fff;border-radius:999px;padding:10px 14px;font-size:13px;font-weight:800;display:flex;align-items:center;gap:8px;box-shadow:0 4px 12px rgba(18,51,43,.15)"><span style="width:10px;height:10px;border-radius:50%;background:#19B27A"></span>Grabando · GPS bueno</div>
+  </div>
+
+  <div style="position:absolute;right:16px;top:96px;display:flex;flex-direction:column;gap:10px">
+    <button aria-label="Centrar en mi posición" style="width:44px;height:44px;border-radius:50%;border:0;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(18,51,43,.15)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12332B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+  </div>
+
+  <div style="position:absolute;left:0;right:0;bottom:0;height:332px;background:#fff;border-radius:28px 28px 0 0;box-shadow:0 -8px 28px rgba(18,51,43,.12);padding:12px 22px 24px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:14px">
+    <div style="width:40px;height:5px;border-radius:999px;background:#D5E7DD"></div>
+    <div style="text-align:center">
+      <div style="font-size:52px;font-weight:900;line-height:1;letter-spacing:-1px">00:42:15</div>
+      <div style="font-size:13px;font-weight:700;color:#4A6A60;margin-top:2px">Tiempo en movimiento</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%">
+      <div style="background:#F4FBF7;border-radius:16px;padding:10px 6px;text-align:center"><div style="font-size:22px;font-weight:900">3,24</div><div style="font-size:12px;font-weight:700;color:#4A6A60">km</div></div>
+      <div style="background:#F4FBF7;border-radius:16px;padding:10px 6px;text-align:center"><div style="font-size:22px;font-weight:900">13'05"</div><div style="font-size:12px;font-weight:700;color:#4A6A60">min / km</div></div>
+      <div style="background:#F4FBF7;border-radius:16px;padding:10px 6px;text-align:center"><div style="font-size:22px;font-weight:900">4.310</div><div style="font-size:12px;font-weight:700;color:#4A6A60">pasos</div></div>
+    </div>
+    <div style="width:100%;background:#FFF1D6;border-radius:16px;padding:10px 14px;font-size:14px;font-weight:700;color:#7A4B00;box-sizing:border-box">Pipo dice: ¡a 600 pasos de tu meta diaria!</div>
+    <div style="display:flex;align-items:center;justify-content:center;gap:22px">
+      <button aria-label="Pausar" style="width:76px;height:76px;border-radius:50%;border:0;background:#0B7F59;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(11,127,89,.35)"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.5" fill="#fff"/><rect x="14" y="5" width="4" height="14" rx="1.5" fill="#fff"/></svg></button>
+      <a href="Summary.dc.html" aria-label="Terminar caminata" style="width:76px;height:76px;border-radius:50%;background:#FFE6DF;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3" fill="#B8341A"/></svg></a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

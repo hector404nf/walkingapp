@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El plugin de ubicación busca estos recursos por nombre en tiempo de ejecución;
+     sin esto, el build de release los borra por parecer sin uso. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_walk,@mipmap/ic_launcher" />

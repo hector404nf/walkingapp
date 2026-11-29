@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Resumen de caminata</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:'Nunito',system-ui,sans-serif}a{text-decoration:none}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;background:#F4FBF7;color:#12332B;padding:20px 20px 24px;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+  <div style="text-align:center">
+    <div style="font-size:28px;font-weight:900;line-height:1.1">¡Gran caminata!</div>
+    <div style="font-size:14px;font-weight:600;color:#4A6A60;margin-top:2px">Sábado 11 · 18:05 a 18:52</div>
+  </div>
+
+  <div style="position:relative;border-radius:24px;overflow:hidden;height:230px;flex-shrink:0">
+    <svg width="350" height="230" viewBox="0 0 350 230" role="img" aria-label="Recorrido completo en el mapa">
+      <rect width="350" height="230" fill="#E9F3E4"/>
+      <rect x="-10" y="20" width="120" height="80" rx="16" fill="#CDEBC8"/>
+      <rect x="230" y="140" width="130" height="100" rx="16" fill="#CDEBC8"/>
+      <path d="M-10 120 C 70 100, 120 150, 200 130 S 320 150, 360 130" stroke="#BFE6EC" stroke-width="26" fill="none"/>
+      <g stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"><path d="M0 60 L350 80"/><path d="M0 190 L350 170"/><path d="M100 0 L120 230"/><path d="M250 0 L230 230"/></g>
+      <path d="M50 195 C 70 170, 60 150, 110 140 S 170 120, 180 95 S 150 60, 200 45 S 280 40, 300 28" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M50 195 C 70 170, 60 150, 110 140 S 170 120, 180 95 S 150 60, 200 45 S 280 40, 300 28" stroke="#F2674A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="50" cy="195" r="9" fill="#19B27A" stroke="#fff" stroke-width="4"/>
+      <circle cx="300" cy="28" r="9" fill="#F2674A" stroke="#fff" stroke-width="4"/>
+    </svg>
+    <div style="position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:800;color:#12332B;display:flex;align-items:center;gap:6px"><span style="width:8px;height:8px;border-radius:50%;background:#19B27A"></span>Inicio<span style="width:8px;height:8px;border-radius:50%;background:#F2674A;margin-left:6px"></span>Fin</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+    <div style="background:#fff;border-radius:18px;padding:12px 14px"><div style="font-size:12px;font-weight:700;color:#4A6A60">Distancia</div><div style="font-size:24px;font-weight:900">3,24 km</div></div>
+    <div style="background:#fff;border-radius:18px;padding:12px 14px"><div style="font-size:12px;font-weight:700;color:#4A6A60">Tiempo</div><div style="font-size:24px;font-weight:900">47:10</div></div>
+    <div style="background:#fff;border-radius:18px;padding:12px 14px"><div style="font-size:12px;font-weight:700;color:#4A6A60">Pasos</div><div style="font-size:24px;font-weight:900">4.310</div></div>
+    <div style="background:#fff;border-radius:18px;padding:12px 14px"><div style="font-size:12px;font-weight:700;color:#4A6A60">Calorías</div><div style="font-size:24px;font-weight:900">186 kcal</div></div>
+  </div>
+
+  <div style="background:linear-gradient(135deg,#FFF1D6,#FFE6DF);border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+    <div style="font-size:15px;font-weight:900">Ganaste en esta caminata</div>
+    <div style="display:flex;gap:10px">
+      <div style="flex:1;background:#fff;border-radius:14px;padding:10px;text-align:center"><div style="font-size:20px;font-weight:900;color:#0B7F59">+120</div><div style="font-size:12px;font-weight:700;color:#4A6A60">XP</div></div>
+      <div style="flex:1;background:#fff;border-radius:14px;padding:10px;text-align:center"><div style="font-size:20px;font-weight:900;color:#7A4B00">+35</div><div style="font-size:12px;font-weight:700;color:#4A6A60">Monedas</div></div>
+      <div style="flex:1;background:#fff;border-radius:14px;padding:10px;text-align:center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="7" fill="#FFB547"/><path d="M8 16l-2 6 6-3 6 3-2-6" fill="#F2674A"/></svg><div style="font-size:12px;font-weight:800;color:#12332B">Explorador 3 km</div></div>
+    </div>
+  </div>
+
+  <div style="flex-grow:1"></div>
+  <div style="display:flex;gap:10px">
+    <button style="flex:1;height:52px;border-radius:999px;border:2px solid #0B7F59;background:#fff;color:#0B7F59;font-family:inherit;font-size:16px;font-weight:900">Compartir ruta</button>
+    <a href="Main.dc.html" style="flex:1;height:52px;border-radius:999px;background:#0B7F59;color:#fff;font-size:16px;font-weight:900;display:flex;align-items:center;justify-content:center">Listo</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
